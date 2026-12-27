@@ -11,9 +11,11 @@ tags: [story]
 pin: false
 media_subpath: '/assets/img/blogs/2026/december/resolusi-untuk-tahun-2027'
 image:
-  path: /6b2035b91b218-happy-christmas-and-happy-new-year-2027_1265_711.webp
+  path: /maxresdefault.jpg
   alt: Selamat Natal dan Tahun Baru 2027
 
 ---
 
 ## Selamat Natal dan Tahun Baru 2027
+
+Tahun 2026 sebentar lagi akan berlalu, banyak sekali peristiwa dan perubahan yang kita alami, termasuk saya sendiri, saya di sini akan menulis apa saja resolusi yang akan saya lakukan dan capai di tahun 2027.
