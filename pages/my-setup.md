@@ -99,9 +99,9 @@ permalink: /my-setup/
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/mouse_logitech_m185.png" alt="Mouse Logitech M185"/></h3>
-    <p><a href="https://www.tokopedia.com/search?q=Logitech%20M185" target="_blank">
-    Mouse Logitech M185</a></p>
+    <h3><img src="/assets/img/my-setup/mouse_logitech_g304.png" alt="Mouse Logitech G304"/></h3>
+    <p><a href="https://www.tokopedia.com/search?q=Logitech%20G304" target="_blank">
+    Mouse Logitech G304</a></p>
   </div>
 
   <div class="grid-item">
@@ -166,7 +166,7 @@ permalink: /my-setup/
 
 </div>
 
-<h1><center>Laptop (Legacy)</center></h1>
+<h1><center>Laptop and Others (Legacy)</center></h1>
 
 <div class="my-grid">
 
@@ -183,9 +183,9 @@ permalink: /my-setup/
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/ssd_samsung_860_evo_1tb.png" alt="SSD Samsung 860 EVO 1TB SATA 3"/></h3>
-    <p><a href="https://www.tokopedia.com/search?q=SSD%20Samsung%20860%20EVO%201TB" target="_blank">
-    SSD Samsung 860 EVO 1TB SATA 3</a></p>
+    <h3><img src="/assets/img/my-setup/mouse_logitech_m185.png" alt="Mouse Logitech M185"/></h3>
+    <p><a href="https://www.tokopedia.com/search?q=Logitech%20M185" target="_blank">
+    Mouse Logitech M185</a></p>
   </div>
 
 </div>
