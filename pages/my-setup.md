@@ -21,37 +21,43 @@ permalink: /my-setup/
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/ram_teamforce_delta_tuf_32gb_3200mhz.png" target="_blank" alt="RAM Teamforce Delta TUF DDR4 32GB (16GBx2) 3200mhz"/></h3>
+    <h3><img src="/assets/img/my-setup/ram_teamforce_delta_tuf_32gb_3200mhz.png" alt="RAM Teamforce Delta TUF DDR4 32GB (16GBx2) 3200mhz"/></h3>
     <p><a href="https://www.tokopedia.com/search?q=RAM%20Teamforce%20Delta%20TUF%20DDR4%2032GB%203200" target="_blank">
     RAM Teamforce Delta TUF DDR4 32GB (16GBx2) 3200mhz</a></p>
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/deepcool_ak400_digital.png" target="_blank" alt="Air Cooler DeepCool AK400 Digital SE"/></h3>
+    <h3><img src="/assets/img/my-setup/asus_prime_9060xt_16gb.png" alt="ASUS Prime RADEON 9060 XT 16GB GDDR6 OC"/></h3>
+    <p><a href="https://www.tokopedia.com/search?q=ASUS%20Prime%209060%20XT%2016GB" target="_blank">
+    GPU ASUS Prime RADEON 9060 XT 16GB GDDR6 OC</a></p>
+  </div>
+
+  <div class="grid-item">
+    <h3><img src="/assets/img/my-setup/deepcool_ak400_digital.png" alt="Air Cooler DeepCool AK400 Digital SE"/></h3>
     <p><a href="https://www.tokopedia.com/search?q=Deepcool%20AK400%20Digital" target="_blank">
     Air Cooler DeepCool AK400 Digital SE</a></p>
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/ssd_samsung_860_evo_1tb.png" target="_blank" alt="SSD Samsung 860 EVO 1TB SATA 3"/></h3>
+    <h3><img src="/assets/img/my-setup/ssd_samsung_860_evo_1tb.png" alt="SSD Samsung 860 EVO 1TB SATA 3"/></h3>
     <p><a href="https://www.tokopedia.com/search?q=SSD%20Samsung%20860%20EVO%201TB" target="_blank">
     SSD Samsung 860 EVO 1TB SATA 3</a></p>
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/ssd_wd_sn850x_2tb.png" target="_blank" alt="SSD WD Black SN850X 2TB NVME Gen 4"/></h3>
+    <h3><img src="/assets/img/my-setup/ssd_wd_sn850x_2tb.png" alt="SSD WD Black SN850X 2TB NVME Gen 4"/></h3>
     <p><a href="https://www.tokopedia.com/search?q=SSD%20WD%20Black%20SN850X%202TB" target="_blank">
     SSD WD Black SN850X 2TB NVME Gen 4</a></p>
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/psu_msi_mag_a750gl_80_gold.png" target="_blank" alt="PSU MSI MAG A750GL 750W 80+ Gold"/></h3>
+    <h3><img src="/assets/img/my-setup/psu_msi_mag_a750gl_80_gold.png" alt="PSU MSI MAG A750GL 750W 80+ Gold"/></h3>
     <p><a href="https://www.tokopedia.com/search?q=PSU%20MSI%20MAG%20A750GL%20750W%2080%20Gold" target="_blank">
     PSU MSI MAG A750GL 750W 80+ Gold</a></p>
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/casing_antec_cx600m_rgb.png" target="_blank" alt="Casing Antec CX600M RGB Black"/></h3>
+    <h3><img src="/assets/img/my-setup/casing_antec_cx600m_rgb.png" alt="Casing Antec CX600M RGB Black"/></h3>
     <p><a href="https://www.tokopedia.com/search?st=&q=Casing%20Antec%20CX600M%20RGB%20Black" target="_blank">
     Casing Antec CX600M RGB Black</a></p>
   </div>
@@ -63,19 +69,19 @@ permalink: /my-setup/
 <div class="my-grid">
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/ps5_fat_disc.png" target="_blank" alt="PlayStation 5 FAT Disc CFI-1218A"/></h3>
+    <h3><img src="/assets/img/my-setup/ps5_fat_disc.png" alt="PlayStation 5 FAT Disc CFI-1218A"/></h3>
     <p><a href="https://www.tokopedia.com/search?q=PS5%20Fat%20Disc" target="_blank">
     PlayStation 5 FAT Disc CFI-1218A</a></p>
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/ps4_slim_1tb.png" target="_blank" alt="PlayStation 4 Slim 1TB"/></h3>
+    <h3><img src="/assets/img/my-setup/ps4_slim_1tb.png" alt="PlayStation 4 Slim 1TB"/></h3>
     <p><a href="https://www.tokopedia.com/search?q=PS4%20Slim%201TB" target="_blank">
     PlayStation 4 Slim 1TB</a></p>
   </div>
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/nintendo_switch_lite.png" target="_blank" alt="Nintendo Switch Lite"/></h3>
+    <h3><img src="/assets/img/my-setup/nintendo_switch_lite.png" alt="Nintendo Switch Lite"/></h3>
     <p><a href="https://www.tokopedia.com/search?q=Nintendo%20Switch%20Lite" target="_blank">
     Nintendo Switch Lite</a></p>
   </div>
@@ -87,7 +93,7 @@ permalink: /my-setup/
 <div class="my-grid">
 
   <div class="grid-item">
-    <h3><img src="/assets/img/my-setup/skyworth_27_h27g30q.png" target="_blank" alt="Monitor Skyworth 27 Inch H27G30Q 2K IPS 180Hz"/></h3>
+    <h3><img src="/assets/img/my-setup/skyworth_27_h27g30q.png" alt="Monitor Skyworth 27 Inch H27G30Q 2K IPS 180Hz"/></h3>
     <p><a href="https://www.tokopedia.com/search?q=Skyworth%2027%20H27G30Q" target="_blank">
     Monitor Skyworth 27" H27G30Q 2K IPS 180Hz</a></p>
   </div>
