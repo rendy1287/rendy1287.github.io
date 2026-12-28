@@ -46,7 +46,7 @@ permalink: /my-setup/
 
   <div class="grid-item">
     <h3><img src="/assets/img/my-setup/psu_msi_mag_a750gl_80_gold.png" alt="PSU MSI MAG A750GL 750W 80+ Gold"/></h3>
-    <p><a href="https://www.tokopedia.com/search?q=PSU%20MSI%20MAG%20A750GL%20750W%2080%20Gold" target="_blank">
+    <p><a href="https://www.tokopedia.com/search?q=MSI%20A750GL" target="_blank">
     PSU MSI MAG A750GL 750W 80+ Gold</a></p>
   </div>
 
